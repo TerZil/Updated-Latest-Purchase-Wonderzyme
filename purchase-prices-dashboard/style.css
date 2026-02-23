@@ -1,0 +1,97 @@
+/* style.css - White-Green-Yellow theme for easy usage */
+
+.main {
+    background-color: #ffffff;  /* Clean white background */
+    padding: 2rem 1rem;
+    color: #333333;  /* Dark text for readability */
+}
+
+h1 {
+    color: #2ecc71;  /* Bright green title */
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 2rem;
+}
+
+/* Larger, easier-to-use inputs */
+.stTextInput > div > div > input,
+.stSelectbox > div > div > select,
+.stMultiselect > div > div > select {
+    font-size: 1.1rem !important;
+    padding: 0.8rem !important;
+    height: 3rem !important;
+    border-radius: 8px !important;
+    border: 1px solid #2ecc71 !important;  /* Green border */
+    background-color: #f8f9fa !important;
+}
+
+/* Nicer buttons - green with yellow hover */
+.stButton > button {
+    background-color: #2ecc71;  /* Green button */
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1.5rem;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #27ae60;  /* Darker green on hover */
+    transform: translateY(-2px);
+}
+
+/* Better table readability */
+.dataframe {
+    font-size: 1rem !important;
+    background-color: #ffffff !important;
+}
+
+.dataframe th {
+    background-color: #2ecc71 !important;  /* Green headers */
+    color: white !important;
+}
+
+.dataframe td {
+    background-color: #f8f9fa !important;  /* Light gray rows */
+    color: #333333 !important;
+}
+
+/* Success messages - yellow background with green border */
+.stSuccess {
+    background-color: #fff3cd !important;  /* Light yellow */
+    color: #2c3e50 !important;
+    border-left: 5px solid #2ecc71 !important;  /* Green left border */
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+/* Captions & labels */
+.stCaption, label {
+    color: #555555 !important;
+    font-size: 1.05rem !important;
+}
+
+/* Wider layout */
+.block-container {
+    max-width: 1400px !important;
+    padding-top: 1rem !important;
+}
+
+/* Sticky filters at top */
+.stSelectbox, .stTextInput {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #ffffff;
+    padding: 0.5rem 0;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Highlight latest price in yellow (optional) */
+.dataframe td:nth-child(3) {  /* Latest Unit Price column */
+    color: #f39c12 !important;  /* Yellow text for prices */
+    font-weight: bold;
+}
